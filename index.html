@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetas Caseras | Cocina Fácil en Casa</title>
+    <meta name="description" content="Descubre recetas caseras fáciles, rápidas y deliciosas para preparar en casa.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff6a00, #ffb347);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #ff6a00;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .recipes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .recipe-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .recipe-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .recipe-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .recipe-card .content {
+            padding: 20px;
+        }
+
+        .recipe-card h3 {
+            margin-top: 0;
+            color: #ff6a00;
+        }
+
+        .adsense {
+            background: #f4f4f4;
+            text-align: center;
+            padding: 25px;
+            margin: 40px 0;
+            border-radius: 10px;
+            color: #777;
+            font-size: 0.9em;
+        }
+
+        footer {
+            background: #ff6a00;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🍳 Recetas Caseras</h1>
+    <p>Comida fácil, rápida y deliciosa hecha en casa</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Recetas</a>
+    <a href="#">Sobre Nosotros</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<div class="container">
+
+    <!-- Espacio para Google AdSense -->
+    <div class="adsense">
+        Aquí irá tu anuncio de Google AdSense
+    </div>
+
+    <section class="recipes">
+
+        <div class="recipe-card">
+            <img src="https://images.unsplash.com/photo-1604909053193-3a2d3a3e5e10" alt="Receta casera">
+            <div class="content">
+                <h3>Pollo al Horno Casero</h3>
+                <p>Una receta clásica, jugosa y llena de sabor, perfecta para toda la familia.</p>
+            </div>
+        </div>
+
+        <div class="recipe-card">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Pasta casera">
+            <div class="content">
+                <h3>Pasta Cremosa</h3>
+                <p>Aprende a preparar una pasta deliciosa con ingredientes simples.</p>
+            </div>
+        </div>
+
+        <div class="recipe-card">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187" alt="Postre casero">
+            <div class="content">
+                <h3>Postre de Chocolate</h3>
+                <p>Ideal para los amantes del dulce, rápido y sin horno.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Segundo bloque AdSense -->
+    <div class="adsense">
+        Aquí puedes colocar otro anuncio de Google AdSense
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Recetas Caseras | <a href="#">Política de Privacidad</a></p>
+</footer>
+
+</body>
+</html>
